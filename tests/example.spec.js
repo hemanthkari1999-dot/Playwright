@@ -1,21 +1,6 @@
-const{ test , expect } = require('@playwright/test');
+const { test, expect } = require('@playwright/test');
 
-test('page title', async () => {
-
-
-  const browser = await chromium.launch();
-
-  const context = await browser.newContext();
-
-  const page = await context.newPage();
-
-
-
+test('page title', async ({ page }) => {
   await page.goto('https://testautomationpractice.blogspot.com/');
-
-  await expect(page).toHaveTitle('Test Automation Practice Blog - Playwright Tutorial');
-
-
-
-
-})
+  await expect(page).toHaveTitle('Automation Testing Practice');
+});

@@ -1,6 +1,5 @@
-// Copy this file to credentials.js, then enter the local login details.
 module.exports = {
-    url: 'https://nbkyouth.vercel.app',
-    username: 'your_username',
-    password: 'your_password'
+    url: process.env.PLAYWRIGHT_BASE_URL || 'https://nbkyouth.vercel.app',
+    username: process.env.USERNAME || 'your_username',
+    password: process.env.PASSWORD || 'your_password'
 };
